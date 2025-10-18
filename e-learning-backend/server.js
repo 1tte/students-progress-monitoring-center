@@ -21,17 +21,21 @@ mongoose.connect(MONGODB_URI)
   .then(() => console.log('Terhubung ke MongoDB!'))
   .catch(err => console.error('Gagal terhubung ke MongoDB:', err));
 
-// Impor Rute dari folder 'src'
+// Impor Rute dari folder 'src' (atau root Anda)
 const authRoutes = require('./routes/authRoutes');
 const userRoutes = require('./routes/userRoutes');
 const courseRoutes = require('./routes/courseRoutes');
 const notificationRoutes = require('./routes/notificationRoutes');
+const faceAttendance = require('./routes/faceAttendance.js');
+const forumRoutes = require('./routes/forumRoutes'); // <-- IMPOR BARU
 
 // Rute
 app.use('/api/auth', authRoutes);
 app.use('/api/courses', courseRoutes);
 app.use('/api/users', userRoutes);
 app.use('/api/notifications', notificationRoutes);
+app.use('/api/attendance', faceAttendance);
+app.use('/api/forum', forumRoutes); // <-- GUNAKAN RUTE BARU
 
 // Mulai server
 app.listen(PORT, () => {

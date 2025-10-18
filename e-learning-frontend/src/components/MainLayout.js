@@ -1,19 +1,18 @@
 import React from 'react';
 import { Outlet, NavLink, useNavigate } from 'react-router-dom';
 import { useAuth } from '../contexts/AuthContext';
-// Import icons from react-icons
-import { 
-  FaTachometerAlt, 
-  FaUsers, 
-  FaBook, 
-  FaUserTie, 
-  FaUserGraduate, 
-  FaUserFriends, 
+import {
+  FaTachometerAlt,
+  FaUsers,
+  FaBook,
+  FaUserTie,
+  FaUserGraduate,
+  FaVideo,
   FaSignOutAlt,
-  FaUser // Tetap impor FaUser jika masih digunakan di tempat lain
+  FaCalendarCheck,
+  FaComments,
 } from 'react-icons/fa';
 
-// URL logo yang Anda berikan
 const LOGO_URL = 'https://pbs.twimg.com/profile_images/1458089909441515523/3PScEEWK_400x400.jpg';
 
 const MainLayout = () => {
@@ -30,29 +29,43 @@ const MainLayout = () => {
     }
   };
 
-  const getSidebarLinks = () => {
+   const getSidebarLinks = () => {
     if (!user) return [];
     
+    // Link forum yang akan kita gunakan berulang kali
+    const forumLink = { to: '/forum', text: 'Forum Diskusi', icon: <FaComments /> };
+
     switch (user.role) {
       case 'admin':
         return [
           { to: '/admin/dashboard', text: 'Dashboard', icon: <FaTachometerAlt /> },
           { to: '/admin/users', text: 'Manajemen Pengguna', icon: <FaUsers /> },
           { to: '/admin/courses', text: 'Manajemen Kursus', icon: <FaBook /> },
+          { to: '/admin/attendance', text: 'Manajemen Absensi', icon: <FaCalendarCheck /> },
+          forumLink, // <-- Tambahkan di sini
+          { to: '/admin/cctv', text: 'CCTV', icon: <FaVideo /> },
         ];
       case 'guru':
         return [
           { to: '/guru/dashboard', text: 'Dashboard', icon: <FaTachometerAlt /> },
           { to: '/guru/courses', text: 'Kursus Saya', icon: <FaUserTie /> },
+          { to: '/guru/attendance', text: 'Manajemen Absensi', icon: <FaCalendarCheck /> },
+          forumLink, // <-- Tambahkan di sini
+          { to: '/guru/cctv', text: 'CCTV', icon: <FaVideo /> },
         ];
       case 'siswa':
         return [
           { to: '/siswa/dashboard', text: 'Dashboard', icon: <FaTachometerAlt /> },
           { to: '/siswa/my-courses', text: 'Kursus Saya', icon: <FaUserGraduate /> },
+          { to: '/siswa/attendance', text: 'Riwayat Absensi', icon: <FaCalendarCheck /> },
+          forumLink, // <-- Tambahkan di sini
         ];
       case 'orangtua':
         return [
           { to: '/orangtua/dashboard', text: 'Dashboard', icon: <FaTachometerAlt /> },
+          forumLink, // <-- Tambahkan di sini
+          { to: '/orangtua/cctv', text: 'CCTV', icon: <FaVideo /> },
+          { to: '/orangtua/attendance', text: 'Absensi Siswa', icon: <FaCalendarCheck /> },
         ];
       default:
         return [];
@@ -69,10 +82,10 @@ const MainLayout = () => {
 
   return (
     <div className="flex min-h-screen bg-gray-50">
-      {/* Static Sidebar Navigation */}
-      <aside className="w-20 sm:w-72 bg-white shadow-lg border-r border-gray-200 flex-shrink-0">
+      {/* Sidebar - Menggunakan w-20 untuk mobile dan w-72 untuk desktop */}
+      <aside className="fixed inset-y-0 left-0 z-50 w-20 sm:w-72 bg-white shadow-lg border-r border-gray-200 flex-shrink-0 transition-all duration-300 ease-in-out">
         <div className="h-full flex flex-col">
-          {/* Sidebar Header - Mengganti FaUser dengan logo */}
+          {/* Sidebar Header - Logo dan Judul */}
           <div className="flex items-center justify-center p-4 border-b border-gray-100 sm:justify-start sm:space-x-3">
             <div className={`w-10 h-10 flex-shrink-0 rounded-full overflow-hidden flex items-center justify-center bg-gray-100`}>
               <img src={LOGO_URL} alt="Company Logo" className="w-full h-full object-cover" />
@@ -151,8 +164,7 @@ const MainLayout = () => {
       </aside>
       
       {/* Main Content */}
-      <div className="flex-1 min-w-0 bg-gray-50">         
-        {/* Page Content - Full Height */}
+      <div className="flex-1 ml-20 sm:ml-72 min-w-0 bg-gray-50 transition-all duration-300 ease-in-out">
         <main className="h-screen overflow-y-auto p-4 sm:p-6 lg:p-8">
           <div className="max-w-7xl mx-auto">
             <Outlet />

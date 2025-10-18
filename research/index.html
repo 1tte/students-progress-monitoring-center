@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Stream Player</title>
+    <!-- Video.js core CSS and JS -->
+    <link href="https://vjs.zencdn.net/8.5.0/video-js.css" rel="stylesheet" />
+    <script src="https://vjs.zencdn.net/8.5.0/video.min.js"></script>
+    
+    <!-- HLS.js for m3u8 stream playback -->
+    <script src="https://cdn.jsdelivr.net/npm/hls.js@1.4.10"></script>
+    
+    <!-- Video.js plugin for HLS -->
+    <script src="https://cdn.jsdelivr.net/npm/videojs-contrib-hls@5.15.0/dist/videojs-contrib-hls.min.js"></script>
+
+    <style>
+        /* General body styling for a clean look */
+        body {
+            background-color: #1a202c; /* Dark background */
+            color: #e2e8f0;
+            font-family: 'Inter', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        /* Container for the video player to center it */
+        .video-container {
+            width: 90%;
+            max-width: 960px;
+            background-color: #2d3748; /* Slightly lighter dark background */
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.08);
+            overflow: hidden; /* Ensures rounded corners are applied */
+        }
+        
+        /* Video.js specific styling for aesthetics */
+        .video-js {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+        }
+
+        /* Styling for the heading and description */
+        h1, p {
+            text-align: center;
+            margin: 20px 0;
+        }
+        
+        h1 {
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        p {
+            font-size: 1rem;
+            opacity: 0.8;
+            padding: 0 20px;
+        }
+
+        /* Responsive adjustments for smaller screens */
+        @media (max-width: 768px) {
+            .video-container {
+                width: 100%;
+            }
+            h1 {
+                font-size: 1.25rem;
+            }
+            p {
+                font-size: 0.875rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="video-container">
+        <h1>Live Stream: Yogyakarta Traffic</h1>
+        <p>This player streams real-time video from the ATCS system in Yogyakarta.</p>
+
+        <!-- The video tag with the specified source -->
+        <video
+            id="my-video"
+            class="video-js vjs-default-skin"
+            controls
+            preload="auto"
+            data-setup='{}'
+        >
+            <!-- The source tag points to the m3u8 playlist file -->
+            <source src="https://cctvjss.jogjakota.go.id/atcs/ATCS_apmd.stream/playlist.m3u8" type="application/x-mpegURL">
+            <p class="vjs-no-js">
+                To view this video please enable JavaScript, and consider upgrading to a
+                web browser that supports HTML5 video.
+            </p>
+        </video>
+    </div>
+
+    <script>
+        // Get the video element by its ID
+        const videoElement = document.getElementById('my-video');
+        
+        // Initialize the Video.js player
+        const player = videojs(videoElement, {}, function onPlayerReady() {
+            // Log that the player is ready
+            console.log('Video.js player is ready.');
+        });
+        
+        // Check if the source is supported by the browser natively
+        if (Hls.isSupported()) {
+            // If HLS is supported, use hls.js to handle playback
+            const hls = new Hls();
+            hls.loadSource('https://cctvjss.jogjakota.go.id/atcs/ATCS_apmd.stream/playlist.m3u8');
+            hls.attachMedia(videoElement);
+            hls.on(Hls.Events.MANIFEST_PARSED, function() {
+                // When the manifest is parsed, play the video
+                player.play();
+            });
+            // Listen for errors from hls.js
+            hls.on(Hls.Events.ERROR, function(event, data) {
+                const errorType = data.type;
+                const errorDetails = data.details;
+                const errorFatal = data.fatal;
+                console.error(`HLS Error: Type=${errorType}, Details=${errorDetails}, Fatal=${errorFatal}`);
+            });
+        } else if (videoElement.canPlayType('application/vnd.apple.mpegurl')) {
+            // For Safari and other browsers that natively support HLS
+            videoElement.src = 'https://cctvjss.jogjakota.go.id/atcs/ATCS_apmd.stream/playlist.m3u8';
+            videoElement.addEventListener('loadedmetadata', function() {
+                player.play();
+            });
+        } else {
+            // Fallback for browsers without HLS support
+            console.error('This browser does not support HLS playback.');
+            player.posterImage.show();
+        }
+    </script>
+
+</body>
+</html>

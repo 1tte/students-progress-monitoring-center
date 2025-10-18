@@ -973,3 +973,282 @@
 {"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-02 16:45:50"}
 {"level":"info","message":"Logout berhasil: ID Pengguna -> Tidak dikenal","timestamp":"2025-09-02 16:45:53"}
 {"level":"info","message":"Login berhasil: ID Pengguna -> 68b68da8f8d587a784840097, email -> siswa@gmail.com","timestamp":"2025-09-02 16:45:58"}
+{"level":"info","message":"Pengguna berhasil mendaftar: ID -> 68be4ab0246d7de717ff9d79","timestamp":"2025-09-08 10:17:04"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68be4ab0246d7de717ff9d79, email -> sugeng@gmail.com","timestamp":"2025-09-08 10:17:14"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68d83f8d587a78484008b, email -> admin@gmail.com","timestamp":"2025-09-08 10:24:09"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 10:24:15"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 10:24:15"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 10:24:20"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 10:24:20"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 10:24:34"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 10:24:34"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 10:24:40"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 10:24:40"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 10:29:47"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 10:29:47"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 10:29:53"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 10:29:53"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 10:29:54"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 10:29:54"}
+{"level":"info","message":"Logout berhasil: ID Pengguna -> Tidak dikenal","timestamp":"2025-09-08 10:36:48"}
+{"level":"info","message":"Logout berhasil: ID Pengguna -> Tidak dikenal","timestamp":"2025-09-08 10:46:07"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68d83f8d587a78484008b, email -> admin@gmail.com","timestamp":"2025-09-08 10:46:18"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 10:46:27"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 10:46:27"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 10:46:27"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 10:46:27"}
+{"level":"info","message":"Logout berhasil: ID Pengguna -> Tidak dikenal","timestamp":"2025-09-08 10:47:09"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68db3f8d587a78484009c, email -> guru@gmail.com","timestamp":"2025-09-08 10:47:16"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:47:16"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:47:16"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:49:16"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:49:16"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:49:16"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:49:19"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:49:19"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:54:08"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:54:08"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:54:08"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:54:55"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:54:55"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:54:56"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:54:56"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:55:29"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:55:29"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:56:01"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:56:01"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:56:01"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:56:03"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:56:03"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:56:10"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:56:10"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:56:27"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:56:27"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:56:30"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:56:30"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:56:43"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:56:43"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68d83f8d587a78484008b, email -> admin@gmail.com","timestamp":"2025-09-08 10:56:54"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 10:56:57"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 10:56:57"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 10:56:58"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 10:56:58"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 10:57:08"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 10:57:08"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 10:57:08"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 10:57:16"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 10:57:16"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:57:29"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:57:29"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:57:32"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 10:57:32"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 10:57:58"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 10:57:58"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 10:58:01"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 10:58:01"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 10:58:14"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 10:58:14"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 10:58:38"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 10:58:38"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 10:59:27"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 10:59:27"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 10:59:30"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 10:59:30"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 10:59:31"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 10:59:31"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 11:01:06"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 11:01:06"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 11:01:06"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 11:01:06"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 11:01:07"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 11:01:07"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 11:01:08"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 11:01:08"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 11:01:08"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 11:01:08"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 11:01:16"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 11:01:16"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 11:01:40"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 11:01:40"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 11:01:47"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 11:01:47"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 11:01:52"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 11:01:52"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 11:01:52"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 11:01:52"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 11:01:54"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 11:01:54"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 11:02:04"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 11:02:04"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 11:02:05"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 11:02:05"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 11:02:08"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 11:02:08"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 11:02:18"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 11:02:18"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 11:02:47"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 11:02:47"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 11:02:52"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 11:02:52"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 11:03:45"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 11:03:45"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 11:03:47"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 11:03:47"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 11:04:06"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 11:04:06"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 11:04:07"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 11:04:07"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 11:04:12"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 11:04:12"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 11:31:57"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 11:31:57"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 11:38:26"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 11:38:26"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 11:46:27"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 11:46:27"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 11:46:29"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 11:46:29"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68d83f8d587a78484008b, email -> admin@gmail.com","timestamp":"2025-09-08 11:56:28"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 11:56:31"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 11:56:31"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 11:56:32"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 11:56:32"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 11:56:38"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 11:56:38"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 12:06:02"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 12:06:02"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 12:06:05"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 12:06:05"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 12:06:13"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 12:06:13"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 12:13:56"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 12:13:56"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 12:20:15"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 12:20:15"}
+{"level":"info","message":"Logout berhasil: ID Pengguna -> Tidak dikenal","timestamp":"2025-09-08 12:20:22"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68db3f8d587a78484009c, email -> guru@gmail.com","timestamp":"2025-09-08 12:20:27"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 12:20:56"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 12:20:56"}
+{"level":"info","message":"Logout berhasil: ID Pengguna -> Tidak dikenal","timestamp":"2025-09-08 12:21:19"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68da8f8d587a784840097, email -> siswa@gmail.com","timestamp":"2025-09-08 12:21:24"}
+{"level":"info","message":"Logout berhasil: ID Pengguna -> Tidak dikenal","timestamp":"2025-09-08 12:22:49"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b6a9e65f3957c958153a2b, email -> orangtua@gmail.com","timestamp":"2025-09-08 12:22:55"}
+{"level":"info","message":"Logout berhasil: ID Pengguna -> Tidak dikenal","timestamp":"2025-09-08 12:23:09"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68d83f8d587a78484008b, email -> admin@gmail.com","timestamp":"2025-09-08 12:23:21"}
+{"level":"info","message":"Logout berhasil: ID Pengguna -> Tidak dikenal","timestamp":"2025-09-08 12:23:23"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68db3f8d587a78484009c, email -> guru@gmail.com","timestamp":"2025-09-08 12:23:28"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 12:23:28"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 12:23:28"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 12:23:30"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-08 12:23:30"}
+{"level":"info","message":"Logout berhasil: ID Pengguna -> Tidak dikenal","timestamp":"2025-09-08 12:23:39"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68da8f8d587a784840097, email -> siswa@gmail.com","timestamp":"2025-09-08 12:23:44"}
+{"level":"info","message":"Logout berhasil: ID Pengguna -> Tidak dikenal","timestamp":"2025-09-08 12:23:51"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b6a9e65f3957c958153a2b, email -> orangtua@gmail.com","timestamp":"2025-09-08 12:23:58"}
+{"level":"info","message":"Logout berhasil: ID Pengguna -> Tidak dikenal","timestamp":"2025-09-08 12:25:51"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68d83f8d587a78484008b, email -> admin@gmail.com","timestamp":"2025-09-08 12:25:58"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 12:26:01"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-08 12:26:01"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 12:26:06"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 12:26:06"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 12:44:36"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 12:44:36"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 12:44:38"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-08 12:44:38"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68db3f8d587a78484009c, email -> guru@gmail.com","timestamp":"2025-09-12 08:41:50"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-12 08:41:50"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-12 08:41:50"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-12 08:41:54"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-12 08:41:55"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-12 08:41:59"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-12 08:41:59"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-12 08:42:01"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-12 08:42:01"}
+{"level":"info","message":"Logout berhasil: ID Pengguna -> Tidak dikenal","timestamp":"2025-09-12 08:42:16"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68d83f8d587a78484008b, email -> admin@gmail.com","timestamp":"2025-09-12 08:42:23"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-12 08:42:26"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-12 08:42:26"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-12 08:55:49"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 10","timestamp":"2025-09-12 08:55:49"}
+{"level":"info","message":"Admin berhasil menghapus pengguna: ID -> 68b69c8f17268323446cd0a0","timestamp":"2025-09-12 08:55:54"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 9","timestamp":"2025-09-12 08:55:54"}
+{"level":"info","message":"Admin berhasil menghapus pengguna: ID -> 68b69bc5ce25292cb81669a2","timestamp":"2025-09-12 08:55:57"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 8","timestamp":"2025-09-12 08:55:57"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-12 08:55:58"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 3","timestamp":"2025-09-12 08:55:58"}
+{"level":"info","message":"Kursus berhasil dihapus: ID Kursus -> 68b6aab25f3957c958153a9f","timestamp":"2025-09-12 08:56:00"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 2","timestamp":"2025-09-12 08:56:00"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 8","timestamp":"2025-09-12 08:59:48"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 8","timestamp":"2025-09-12 08:59:48"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68db3f8d587a78484009c, email -> guru@gmail.com","timestamp":"2025-09-12 09:03:48"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-12 09:03:48"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-12 09:03:48"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-12 09:03:51"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-12 09:03:51"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68d83f8d587a78484008b, email -> admin@gmail.com","timestamp":"2025-09-12 10:04:12"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 2","timestamp":"2025-09-12 10:05:41"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 2","timestamp":"2025-09-12 10:05:41"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 8","timestamp":"2025-09-12 10:05:47"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 8","timestamp":"2025-09-12 10:05:47"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68db3f8d587a78484009c, email -> guru@gmail.com","timestamp":"2025-09-12 10:08:04"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-12 10:08:04"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-09-12 10:08:04"}
+{"level":"info","message":"Logout berhasil: ID Pengguna -> Tidak dikenal","timestamp":"2025-09-12 10:08:44"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68da8f8d587a784840097, email -> siswa@gmail.com","timestamp":"2025-09-12 10:08:48"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68d83f8d587a78484008b, email -> admin@gmail.com","timestamp":"2025-09-12 11:10:09"}
+{"level":"info","message":"Logout berhasil: ID Pengguna -> Tidak dikenal","timestamp":"2025-09-12 11:10:32"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68da8f8d587a784840097, email -> siswa@gmail.com","timestamp":"2025-09-12 11:10:37"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68d83f8d587a78484008b, email -> admin@gmail.com","timestamp":"2025-10-01 23:55:16"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 8","timestamp":"2025-10-01 23:55:18"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 8","timestamp":"2025-10-01 23:55:18"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 2","timestamp":"2025-10-01 23:55:19"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 2","timestamp":"2025-10-01 23:55:19"}
+{"level":"info","message":"Logout berhasil: ID Pengguna -> Tidak dikenal","timestamp":"2025-10-01 23:55:29"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68db3f8d587a78484009c, email -> guru@gmail.com","timestamp":"2025-10-01 23:55:34"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-10-01 23:55:34"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-10-01 23:55:34"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-10-01 23:55:37"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-10-01 23:55:37"}
+{"level":"info","message":"Logout berhasil: ID Pengguna -> Tidak dikenal","timestamp":"2025-10-01 23:55:43"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68da8f8d587a784840097, email -> siswa@gmail.com","timestamp":"2025-10-01 23:55:48"}
+{"level":"info","message":"Logout berhasil: ID Pengguna -> Tidak dikenal","timestamp":"2025-10-01 23:56:05"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b6a9e65f3957c958153a2b, email -> orangtua@gmail.com","timestamp":"2025-10-01 23:56:14"}
+{"level":"info","message":"Logout berhasil: ID Pengguna -> Tidak dikenal","timestamp":"2025-10-01 23:56:30"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68d83f8d587a78484008b, email -> admin@gmail.com","timestamp":"2025-10-02 07:26:42"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 8","timestamp":"2025-10-02 07:26:52"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 8","timestamp":"2025-10-02 07:26:52"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 2","timestamp":"2025-10-02 07:26:54"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 2","timestamp":"2025-10-02 07:26:54"}
+{"level":"warn","message":"Login gagal: Kredensial tidak valid -> guru@gmail.com","timestamp":"2025-10-18 10:26:39"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68db3f8d587a78484009c, email -> guru@gmail.com","timestamp":"2025-10-18 10:26:41"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-10-18 10:26:42"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-10-18 10:26:42"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-10-18 10:29:27"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-10-18 10:29:27"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68db3f8d587a78484009c, email -> guru@gmail.com","timestamp":"2025-10-18 10:29:36"}
+{"level":"warn","message":"Login gagal: Kredensial tidak valid -> guru@gmaill.com","timestamp":"2025-10-18 10:30:49"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68db3f8d587a78484009c, email -> guru@gmail.com","timestamp":"2025-10-18 10:30:57"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-10-18 10:30:57"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-10-18 10:30:57"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68d83f8d587a78484008b, email -> admin@gmail.com","timestamp":"2025-10-18 10:31:23"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-10-18 10:31:37"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-10-18 10:31:37"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-10-18 10:31:43"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-10-18 10:31:43"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-10-18 10:31:43"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-10-18 10:31:43"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-10-18 10:31:49"}
+{"level":"info","message":"Daftar kursus guru berhasil diambil. ID Guru: 68b68db3f8d587a78484009c, Total: 2","timestamp":"2025-10-18 10:31:49"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 2","timestamp":"2025-10-18 10:32:11"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 2","timestamp":"2025-10-18 10:32:15"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 2","timestamp":"2025-10-18 10:32:15"}
+{"level":"info","message":"Admin berhasil mengambil daftar pengguna. Total: 8","timestamp":"2025-10-18 10:32:16"}
+{"level":"info","message":"Logout berhasil: ID Pengguna -> Tidak dikenal","timestamp":"2025-10-18 10:32:32"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68d83f8d587a78484008b, email -> admin@gmail.com","timestamp":"2025-10-18 10:32:37"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68d83f8d587a78484008b, email -> admin@gmail.com","timestamp":"2025-10-18 10:33:26"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68d83f8d587a78484008b, email -> admin@gmail.com","timestamp":"2025-10-18 10:35:49"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68d83f8d587a78484008b, email -> admin@gmail.com","timestamp":"2025-10-18 10:36:06"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 2","timestamp":"2025-10-18 10:37:36"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 2","timestamp":"2025-10-18 10:38:03"}
+{"level":"info","message":"Daftar kursus berhasil diambil. Total: 2","timestamp":"2025-10-18 10:38:03"}
+{"level":"info","message":"Login berhasil: ID Pengguna -> 68b68d83f8d587a78484008b, email -> admin@gmail.com","timestamp":"2025-10-18 10:38:52"}
