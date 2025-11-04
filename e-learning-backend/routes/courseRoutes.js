@@ -20,12 +20,12 @@ const upload = multer({ storage: storage });
 // Rute-rute publik atau tanpa parameter
 // @route   GET /api/courses/my-enrolled-courses
 // @desc    Get courses that the authenticated student is enrolled in
-// @access  Private (Siswa)
+// @route   GET /api/courses/my-enrolled-courses
 router.get('/my-enrolled-courses', protect, restrictTo(['siswa']), async (req, res) => {
   try {
     const courses = await Course.find({ students: req.user._id })
       .populate('instructor', 'name email')
-      .select('title description instructor');
+      .select('_id title description instructor'); // <--- TAMBAHKAN _id
     res.status(200).json(courses);
   } catch (error) {
     res.status(500).json({ message: 'Gagal mengambil daftar kursus yang diikuti' });
@@ -34,12 +34,12 @@ router.get('/my-enrolled-courses', protect, restrictTo(['siswa']), async (req, r
 
 // @route   GET /api/courses/discover
 // @desc    Get all courses that the student is not yet enrolled in
-// @access  Private (Siswa)
+// @route   GET /api/courses/discover
 router.get('/discover', protect, restrictTo(['siswa']), async (req, res) => {
   try {
     const courses = await Course.find({ students: { $nin: [req.user._id] } })
       .populate('instructor', 'name email')
-      .select('title description instructor');
+      .select('_id title description instructor'); // <--- TAMBAKAN _id
     res.status(200).json(courses);
   } catch (error) {
     res.status(500).json({ message: 'Gagal mengambil kursus' });

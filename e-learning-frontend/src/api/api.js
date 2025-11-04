@@ -1,8 +1,9 @@
+// C:\...\[P] SPMC\e-learning-frontend\src\api\api.js
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: 'http://localhost:5000/api',
-  withCredentials: true, // This tells Axios to include cookies
+  baseURL: process.env.REACT_APP_API_BASE_URL,
+  withCredentials: true,
 });
 
 export default api;

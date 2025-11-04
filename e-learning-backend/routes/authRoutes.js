@@ -50,7 +50,8 @@ router.post('/login', async (req, res) => {
       const token = generateToken(user._id, user.role);
       res.cookie('token', token, {
         httpOnly: true,
-        secure: process.env.NODE_ENV === 'production',
+        // secure: process.env.NODE_ENV === 'production',
+        secure: false,
         maxAge: 3600000
       });
       logger.info(`Login berhasil: ID Pengguna -> ${user._id}, email -> ${email}`);

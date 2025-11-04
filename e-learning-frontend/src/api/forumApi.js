@@ -1,11 +1,11 @@
-    import axios from 'axios';
+import axios from 'axios';
 
 // Konfigurasi instance axios.
 // Pastikan baseURL menunjuk ke server backend Anda.
-const api = axios.create({
-  baseURL: 'http://localhost:5000/api', // Sesuaikan jika port backend Anda berbeda
-  withCredentials: true, // PENTING: agar cookie (berisi token JWT) bisa dikirim
-});
+  const api = axios.create({
+    baseURL: process.env.REACT_APP_API_BASE_URL, // Sesuaikan jika port backend Anda berbeda
+    withCredentials: true, // PENTING: agar cookie (berisi token JWT) bisa dikirim
+  });
 
 // Fungsi untuk mendapatkan semua postingan
 export const getAllPosts = async () => {

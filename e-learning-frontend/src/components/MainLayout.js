@@ -1,16 +1,9 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Outlet, NavLink, useNavigate } from 'react-router-dom';
 import { useAuth } from '../contexts/AuthContext';
 import {
-  FaTachometerAlt,
-  FaUsers,
-  FaBook,
-  FaUserTie,
-  FaUserGraduate,
-  FaVideo,
-  FaSignOutAlt,
-  FaCalendarCheck,
-  FaComments,
+  FaTachometerAlt, FaUsers, FaBook, FaUserTie, FaUserGraduate,
+  FaVideo, FaSignOutAlt, FaCalendarCheck, FaComments, FaBars, FaTimes
 } from 'react-icons/fa';
 
 const LOGO_URL = 'https://pbs.twimg.com/profile_images/1458089909441515523/3PScEEWK_400x400.jpg';
@@ -18,6 +11,8 @@ const LOGO_URL = 'https://pbs.twimg.com/profile_images/1458089909441515523/3PScE
 const MainLayout = () => {
   const { user, logout } = useAuth();
   const navigate = useNavigate();
+  // State untuk mengontrol visibilitas menu di mobile
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   const handleLogout = async () => {
     try {
@@ -29,10 +24,9 @@ const MainLayout = () => {
     }
   };
 
-   const getSidebarLinks = () => {
+  const getSidebarLinks = () => {
     if (!user) return [];
     
-    // Link forum yang akan kita gunakan berulang kali
     const forumLink = { to: '/forum', text: 'Forum Diskusi', icon: <FaComments /> };
 
     switch (user.role) {
@@ -42,7 +36,7 @@ const MainLayout = () => {
           { to: '/admin/users', text: 'Manajemen Pengguna', icon: <FaUsers /> },
           { to: '/admin/courses', text: 'Manajemen Kursus', icon: <FaBook /> },
           { to: '/admin/attendance', text: 'Manajemen Absensi', icon: <FaCalendarCheck /> },
-          forumLink, // <-- Tambahkan di sini
+          forumLink,
           { to: '/admin/cctv', text: 'CCTV', icon: <FaVideo /> },
         ];
       case 'guru':
@@ -50,7 +44,7 @@ const MainLayout = () => {
           { to: '/guru/dashboard', text: 'Dashboard', icon: <FaTachometerAlt /> },
           { to: '/guru/courses', text: 'Kursus Saya', icon: <FaUserTie /> },
           { to: '/guru/attendance', text: 'Manajemen Absensi', icon: <FaCalendarCheck /> },
-          forumLink, // <-- Tambahkan di sini
+          forumLink,
           { to: '/guru/cctv', text: 'CCTV', icon: <FaVideo /> },
         ];
       case 'siswa':
@@ -58,12 +52,12 @@ const MainLayout = () => {
           { to: '/siswa/dashboard', text: 'Dashboard', icon: <FaTachometerAlt /> },
           { to: '/siswa/my-courses', text: 'Kursus Saya', icon: <FaUserGraduate /> },
           { to: '/siswa/attendance', text: 'Riwayat Absensi', icon: <FaCalendarCheck /> },
-          forumLink, // <-- Tambahkan di sini
+          forumLink,
         ];
       case 'orangtua':
         return [
           { to: '/orangtua/dashboard', text: 'Dashboard', icon: <FaTachometerAlt /> },
-          forumLink, // <-- Tambahkan di sini
+          forumLink,
           { to: '/orangtua/cctv', text: 'CCTV', icon: <FaVideo /> },
           { to: '/orangtua/attendance', text: 'Absensi Siswa', icon: <FaCalendarCheck /> },
         ];
@@ -80,92 +74,105 @@ const MainLayout = () => {
     orangtua: 'bg-purple-500'
   };
 
-  return (
-    <div className="flex min-h-screen bg-gray-50">
-      {/* Sidebar - Menggunakan w-20 untuk mobile dan w-72 untuk desktop */}
-      <aside className="fixed inset-y-0 left-0 z-50 w-20 sm:w-72 bg-white shadow-lg border-r border-gray-200 flex-shrink-0 transition-all duration-300 ease-in-out">
-        <div className="h-full flex flex-col">
-          {/* Sidebar Header - Logo dan Judul */}
-          <div className="flex items-center justify-center p-4 border-b border-gray-100 sm:justify-start sm:space-x-3">
-            <div className={`w-10 h-10 flex-shrink-0 rounded-full overflow-hidden flex items-center justify-center bg-gray-100`}>
-              <img src={LOGO_URL} alt="Company Logo" className="w-full h-full object-cover" />
-            </div>
-            <div className="hidden sm:block">
-              <h2 className="text-lg font-semibold text-gray-900 capitalize">
-                {user?.role} Portal
-              </h2>
-            </div>
-          </div>
-          
-          {/* Navigation Links */}
-          <nav className="flex-1 p-2 sm:p-4 overflow-y-auto">
-            <ul className="space-y-2">
-              {sidebarLinks.map((link, index) => (
-                <li key={link.to}>
-                  <NavLink 
-                    to={link.to} 
-                    className={({ isActive }) => 
-                      `flex items-center px-2 py-3 sm:px-4 font-medium rounded-xl transition-all duration-200 group ${
-                        isActive 
-                          ? `${roleColors[user?.role] || 'bg-blue-500'} text-white shadow-lg` 
-                          : 'text-gray-600 hover:text-gray-900 hover:bg-gray-100'
-                      }`
-                    }
-                  >
-                    <span className="w-6 h-6 flex items-center justify-center flex-shrink-0">
-                      {link.icon}
-                    </span>
-                    <span className="ml-4 truncate hidden sm:block">
-                      {link.text}
-                    </span>
-                    {/* Mobile Tooltip */}
-                    <div className="sm:hidden absolute left-16 bg-gray-900 text-white px-2 py-1 rounded text-xs opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none whitespace-nowrap z-50">
-                      {link.text}
-                    </div>
-                  </NavLink>
-                </li>
-              ))}
-            </ul>
-          </nav>
-          
-          {/* User Profile & Logout */}
-          <div className="p-2 sm:p-4 border-t border-gray-100 space-y-4">
-            {/* User Info - Hidden on Mobile */}
-            <div className="hidden sm:flex items-center space-x-3 p-3 bg-gray-50 rounded-xl">
-              <div className={`w-10 h-10 ${roleColors[user?.role] || 'bg-gray-500'} rounded-full flex items-center justify-center flex-shrink-0`}>
-                <span className="text-white font-semibold text-sm">
-                  {user?.name?.charAt(0).toUpperCase()} 
+  // Komponen Sidebar yang bisa digunakan ulang
+  const SidebarContent = () => (
+    <div className="h-full flex flex-col bg-white">
+      {/* Header Sidebar */}
+      <div className="flex items-center justify-start p-4 border-b border-gray-100 space-x-3">
+        <div className="w-10 h-10 flex-shrink-0 rounded-full overflow-hidden bg-gray-100">
+          <img src={LOGO_URL} alt="Company Logo" className="w-full h-full object-cover" />
+        </div>
+        <div>
+          <h2 className="text-lg font-semibold text-gray-900 capitalize">
+            {user?.role} Portal
+          </h2>
+        </div>
+      </div>
+      
+      {/* Link Navigasi */}
+      <nav className="flex-1 p-4 overflow-y-auto">
+        <ul className="space-y-2">
+          {sidebarLinks.map((link) => (
+            <li key={link.to}>
+              <NavLink 
+                to={link.to} 
+                onClick={() => setIsMobileMenuOpen(false)} // Tutup menu saat link di-klik
+                className={({ isActive }) => 
+                  `flex items-center px-4 py-3 font-medium rounded-xl transition-all duration-200 group ${
+                    isActive 
+                      ? `${roleColors[user?.role] || 'bg-blue-500'} text-white shadow-lg` 
+                      : 'text-gray-600 hover:text-gray-900 hover:bg-gray-100'
+                  }`
+                }
+              >
+                <span className="w-6 h-6 flex items-center justify-center flex-shrink-0">
+                  {link.icon}
                 </span>
-              </div>
-              <div className="min-w-0 flex-1">
-                <div className="text-sm font-semibold text-gray-900 truncate">
-                  {user?.name}
-                </div>
-                <div className="text-xs text-gray-500 truncate">
-                  {user?.email}
-                </div>
-              </div>
-            </div>
-            
-            {/* Logout Button */}
-            <button 
-              onClick={handleLogout} 
-              className="w-full flex items-center justify-center px-2 py-3 sm:px-4 text-sm font-medium text-red-600 bg-red-50 rounded-xl hover:bg-red-100 transition-colors duration-200 group relative"
-            >
-              <FaSignOutAlt className="w-4 h-4 sm:mr-2" />
-              <span className="hidden sm:block">Logout</span>
-              {/* Mobile Tooltip */}
-              <div className="sm:hidden absolute left-16 bg-gray-900 text-white px-2 py-1 rounded text-xs opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none whitespace-nowrap z-50">
-                Logout
-              </div>
-            </button>
+                <span className="ml-4 truncate">{link.text}</span>
+              </NavLink>
+            </li>
+          ))}
+        </ul>
+      </nav>
+      
+      {/* Profil & Logout */}
+      <div className="p-4 border-t border-gray-100 space-y-4">
+        <div className="flex items-center space-x-3 p-3 bg-gray-50 rounded-xl">
+          <div className={`w-10 h-10 ${roleColors[user?.role] || 'bg-gray-500'} rounded-full flex items-center justify-center flex-shrink-0`}>
+            <span className="text-white font-semibold text-sm">
+              {user?.name?.charAt(0).toUpperCase()} 
+            </span>
+          </div>
+          <div className="min-w-0 flex-1">
+            <div className="text-sm font-semibold text-gray-900 truncate">{user?.name}</div>
+            <div className="text-xs text-gray-500 truncate">{user?.email}</div>
           </div>
         </div>
+        
+        <button 
+          onClick={handleLogout} 
+          className="w-full flex items-center justify-center px-4 py-3 text-sm font-medium text-red-600 bg-red-50 rounded-xl hover:bg-red-100 transition-colors duration-200"
+        >
+          <FaSignOutAlt className="w-4 h-4 mr-2" />
+          <span>Logout</span>
+        </button>
+      </div>
+    </div>
+  );
+
+  return (
+    <div className="min-h-screen bg-gray-100">
+      {/* Sidebar untuk Desktop */}
+      <aside className="fixed inset-y-0 left-0 z-30 w-72 transform -translate-x-full md:translate-x-0 bg-white shadow-lg border-r border-gray-200 transition-transform duration-300 ease-in-out">
+        <SidebarContent />
       </aside>
+
+      {/* Sidebar untuk Mobile (Drawer) */}
+      <aside className={`fixed inset-y-0 left-0 z-50 w-72 bg-white shadow-lg transform transition-transform duration-300 ease-in-out md:hidden ${isMobileMenuOpen ? 'translate-x-0' : '-translate-x-full'}`}>
+        <SidebarContent />
+      </aside>
+
+      {/* Overlay saat menu mobile terbuka */}
+      {isMobileMenuOpen && (
+        <div 
+          className="fixed inset-0 bg-black bg-opacity-50 z-40 md:hidden"
+          onClick={() => setIsMobileMenuOpen(false)}
+        ></div>
+      )}
       
-      {/* Main Content */}
-      <div className="flex-1 ml-20 sm:ml-72 min-w-0 bg-gray-50 transition-all duration-300 ease-in-out">
-        <main className="h-screen overflow-y-auto p-4 sm:p-6 lg:p-8">
+      {/* Konten Utama */}
+      <div className="md:ml-72 flex flex-col min-h-screen">
+        {/* Header untuk Mobile */}
+        <header className="md:hidden sticky top-0 z-20 flex items-center justify-between w-full h-16 px-4 bg-white border-b border-gray-200 shadow-sm">
+            <button onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)} className="text-gray-600 hover:text-gray-900">
+                {isMobileMenuOpen ? <FaTimes size={20} /> : <FaBars size={20} />}
+            </button>
+            <div className="flex items-center">
+                <img src={LOGO_URL} alt="Logo" className="w-8 h-8 rounded-full object-cover" />
+            </div>
+        </header>
+
+        <main className="flex-1 p-4 sm:p-6 lg:p-8">
           <div className="max-w-7xl mx-auto">
             <Outlet />
           </div>
